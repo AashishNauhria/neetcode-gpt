@@ -21,7 +21,7 @@ class Solution:
 
         for i in range(len(w)):
             output = (y_hat-y_true)*y_hat*(1-y_hat)*x[i]
-            final = np.round(output, 5)
+            final = round(output, 5)
             dL_dw.append(final)
 
         dL_db = (y_hat-y_true)*y_hat*(1-y_hat)
